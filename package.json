@@ -1,15 +1,15 @@
 {
-  "name": "glitch-park-repo",
+  "name": "tshirt-generator",
   "version": "1.0.0",
-  "description": "Immersive Single-Page Web App for Glitch Park",
-  "main": "grid.js",
+  "description": "Print-on-demand t-shirts, built with three.js",
+  "main": "index.js",
   "scripts": {
     "dev": "webpack serve --config ./webpack.dev.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "Tavius Koktavy",
-  "license": "ISC",
+  "license": "Apache-2.0",
   "devDependencies": {
     "@types/three": "^0.153.0",
     "file-loader": "^6.2.0",
